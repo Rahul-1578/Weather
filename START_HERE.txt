@@ -1,0 +1,20 @@
+WEATHER FORECAST APP - kaise chalaye
+====================================
+
+1. Is zip ko Extract All karo (zip ke andar se files mat kholo).
+2. Windows par:  run_web.bat par DOUBLE-CLICK karo.
+   - Pehli baar libraries install hongi, phir browser khul jayega
+     (agar page na khule to http://127.0.0.1:5000 khud kholo).
+   - Location ka popup aaye to Allow dabao.
+   - Band karne ke liye us black window me Ctrl+C dabao.
+3. Desktop APP window (no browser tabs):  run_desktop.bat
+   (old simple Tk version: run_classic_desktop.bat)
+
+VS Code me:  File > Open Folder > yahi folder, phir terminal me
+    pip install -r requirements.txt
+    python web_app.py
+
+Mac/Linux:  bash run.sh
+
+Python 3.11 ya naya chahiye (python.org). Python 3.12 sabse safe hai.
+Details: README.md

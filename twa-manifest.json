@@ -1,0 +1,18 @@
+{
+  "packageId": "com.example.weatherforecast",
+  "host": "YOUR-APP.onrender.com",
+  "name": "Weather Forecast",
+  "launcherName": "Weather",
+  "display": "standalone",
+  "themeColor": "#2f80d8",
+  "navigationColor": "#2f80d8",
+  "backgroundColor": "#2f80d8",
+  "startUrl": "/",
+  "iconUrl": "https://YOUR-APP.onrender.com/static/icon-512.png",
+  "maskableIconUrl": "https://YOUR-APP.onrender.com/static/icon-512.png",
+  "webManifestUrl": "https://YOUR-APP.onrender.com/manifest.webmanifest",
+  "enableNotifications": true,
+  "fallbackType": "customtabs",
+  "appVersion": "1.0.0",
+  "appVersionCode": 1
+}

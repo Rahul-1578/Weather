@@ -1,0 +1,1 @@
+scikit-learn>=1.4   # optional: adds the gradient-boosting model to the tomorrow prediction

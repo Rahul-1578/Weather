@@ -1,0 +1,17 @@
+# Render blueprint: New > Blueprint > pick this repository. Free plan sleeps when idle and has no persistent disk,
+# so Sync/Push data is lost on redeploy (add a disk or a database for permanent storage).
+services:
+  - type: web
+    name: weather-forecast
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/config
+    envVars:
+      - key: MAPTILER_KEY
+        sync: false
+      - key: VAPID_PUBLIC_KEY
+        sync: false
+      - key: VAPID_PRIVATE_KEY
+        sync: false
+      - key: VAPID_SUBJECT
+        sync: false
